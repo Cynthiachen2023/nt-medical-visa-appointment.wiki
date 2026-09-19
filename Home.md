@@ -1,4 +1,4 @@
-# Bupa Appointment Monitor
+# NT Medical Visa Appointment Monitor
 
 用于监控 Bupa Darwin 医疗签证体检预约日期的 Windows 桌面程序。
 
